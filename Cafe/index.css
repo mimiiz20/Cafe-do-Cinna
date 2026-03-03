@@ -1,0 +1,56 @@
+h1 {
+    font-size: 60px; 
+    margin-bottom: 10px; 
+}
+
+body {
+    background-color: rgb(171, 200, 226);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: #41b1e6;
+    font-family: "Delius", cursive;
+    text-align: center;
+}
+
+.foto-cina{
+    border-radius: 20px;
+    border: 5px solid #92d6f5;
+    box-shadow: 0px 0px 20px #92d6f5;
+    width: 400px;
+    height: 280px;
+    margin: 15px;
+    transition: 0.5s;
+}   
+
+/* Estilizando os botões */
+button {
+    /* 1. Tirando a linha/borda do botão */
+    border: none;
+    outline: none;
+    text-decoration: none; /* Caso seja um link (<a>) */
+
+    /* 2. Cores: Azul e Branco */
+    background-color: #41b1e6; /* O mesmo azul que você usou no texto */
+    color: white;              /* Cor da fonte branca */
+
+    /* 3. Ajustando a fonte para combinar com o resto do site */
+    font-family: "Delius", cursive;
+    font-size: 18px;
+    
+    /* Ajustes extras para ficarem bonitos */
+    padding: 10px 25px;
+    margin: 10px;
+    border-radius: 12px;       /* Bordas arredondadas como na sua foto */
+    cursor: pointer;
+    transition: 0.3s;          /* Suaviza a troca de cor */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background-color: #3598c7; /* Um azul um pouco mais escuro */
+    transform: scale(1.05);    /* Dá um leve zoom igual à sua foto */
+}
